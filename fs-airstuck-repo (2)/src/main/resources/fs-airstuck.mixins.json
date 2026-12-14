@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "pl.fsairstuck.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "EntityMixin",
+    "KeyboardInputMixin",
+    "ClientPlayNetworkHandlerMixin",
+    "ClientPlayerEntityMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}

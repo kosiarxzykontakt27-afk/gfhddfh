@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "fs-airstuck",
+  "version": "${version}",
+  "name": "Fs-AirStuck",
+  "description": "Zawies sie w powietrzu: bez cofania, bez knockbacku, bez obrazen od upadku. Bind + menu.",
+  "authors": ["you"],
+  "environment": "client",
+  "entrypoints": { "client": ["pl.fsairstuck.FsAirStuckClient"] },
+  "mixins": ["fs-airstuck.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
